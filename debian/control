@@ -1,0 +1,49 @@
+Source: inflatelib
+Section: libs
+Maintainer: Jan-Joost Spanjers <oss@hiberis.nl>
+Build-Depends:
+ debhelper-compat (= 14),
+ cmake,
+ doxygen,
+ graphviz,
+ libcatch2-dev,
+ zlib1g-dev,
+Standards-Version: 4.7.4
+Homepage: https://github.com/microsoft/inflatelib
+Vcs-Browser: https://salsa.debian.org/jspanjers/inflatelib
+Vcs-Git: https://salsa.debian.org/jspanjers/inflatelib.git
+
+Package: libinflatelib-dev
+Section: libdevel
+Architecture: any
+Multi-Arch: same
+Depends:
+ libinflatelib1 (= ${binary:Version}),
+Description: Deflate/Deflate64 decompression library -- development files
+ InflateLib is a Deflate/Deflate64 decompression library written in C based
+ off dotnet's System.IO.Compression implementation.
+ .
+ This package provides the headers and development files needed to
+ build applications using inflatelib.
+
+Package: libinflatelib-doc
+Section: doc
+Architecture: all
+Depends: ${misc:Depends}
+Description: Deflate/Deflate64 decompression library -- documentation
+ InflateLib is a Deflate/Deflate64 decompression library written in C based
+ off dotnet's System.IO.Compression implementation.
+ .
+ This package provides the API documentation.
+
+Package: libinflatelib1
+Architecture: any
+Multi-Arch: same
+Depends:
+ ${shlibs:Depends},
+Description: Deflate/Deflate64 decompression library
+ InflateLib is a Deflate/Deflate64 decompression library written in C based
+ off dotnet's System.IO.Compression implementation.
+ .
+ This package provides the shared library needed to run applications
+ that link to it.
