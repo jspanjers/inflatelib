@@ -1,5 +1,11 @@
-Tests: build
-Depends:
- build-essential,
- cmake,
- inflatelib-dev,
+Tests: adequate
+Depends: @, adequate, debhelper
+Restrictions: superficial
+
+Tests-Directory: debian/tests/build-c
+Tests: build-c
+Depends: build-essential, cmake, libinflatelib-dev
+
+Tests-Directory: debian/tests/build-cpp
+Tests: build-cpp
+Depends: build-essential, cmake, libinflatelib-dev
