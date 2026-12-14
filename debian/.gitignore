@@ -1,0 +1,11 @@
+.debhelper/
+debhelper-build-stamp
+files
+libinflatelib-dev.debhelper.log
+libinflatelib-dev/
+libinflatelib-doc.debhelper.log
+libinflatelib-doc/
+libinflatelib1.debhelper.log
+libinflatelib1.substvars
+libinflatelib1/
+tmp/
