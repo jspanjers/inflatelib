@@ -1,18 +1,17 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Source: https://github.com/microsoft/inflatelib
 Upstream-Name: inflatelib
-Upstream-Contact: <preferred name and address to reach the upstream project>
+Upstream-Contact: https://github.com/microsoft/inflatelib/issues
+Source: https://github.com/microsoft/inflatelib
 
-Files:
- *
-Copyright:
- Copyright © Microsoft Corporation
+Files: *
+Copyright: Copyright © Microsoft Corporation
+           Microsoft
+           Microsoft Corporation
+           Microsoft Corporation. \0
 License: Expat
 
-Files:
- debian/*
-Copyright:
- 2026 Jan-Joost Spanjers <oss@hiberis.nl>
+Files: debian/*
+Copyright: 2026, Jan-Joost Spanjers <oss@hiberis.nl>
 License: Expat
 
 License: Expat

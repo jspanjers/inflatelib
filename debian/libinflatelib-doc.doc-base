@@ -1,0 +1,8 @@
+Document: inflatelib-api
+Title: InflateLib API Reference Manual
+Abstract: API reference documentation for libinflatelib.
+Section: Programming
+
+Format: HTML
+Index: /usr/share/doc/inflatelib/html/index.html
+Files: /usr/share/doc/inflatelib/html/*.html

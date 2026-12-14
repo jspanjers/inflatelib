@@ -1,0 +1,8 @@
+libinflatelib.so.1 libinflatelib1 #MINVER#
+* Build-Depends-Package: libinflate-dev
+ inflatelib_destroy@Base 1.0.0
+ inflatelib_inflate64@Base 1.0.0
+ inflatelib_inflate@Base 1.0.0
+ inflatelib_init_@Base 1.0.0
+ inflatelib_reset@Base 1.0.0
+ inflatelib_version@Base 1.0.0
