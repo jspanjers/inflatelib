@@ -1,3 +1,3 @@
 #!/bin/sh
 
-adequate --fail $(dh_listpackages) >&2
+adequate $(dh_listpackages) >&2

@@ -8,8 +8,6 @@ Build-Depends:
  cmake,
  doxygen,
  graphviz,
- libcatch2-dev,
- zlib1g-dev,
 Standards-Version: 4.6.2
 Homepage: https://github.com/microsoft/inflatelib
 Vcs-Browser: https://salsa.debian.org/jspanjers/inflatelib
@@ -21,6 +19,7 @@ Architecture: any
 Multi-Arch: same
 Depends:
  libinflatelib1 (= ${binary:Version}),
+ ${misc:Depends},
 Description: Deflate/Deflate64 decompression library -- development files
  InflateLib is a Deflate/Deflate64 decompression library written in C based
  off dotnet's System.IO.Compression implementation.
@@ -43,6 +42,7 @@ Architecture: any
 Multi-Arch: same
 Depends:
  ${shlibs:Depends},
+ ${misc:Depends},
 Description: Deflate/Deflate64 decompression library
  InflateLib is a Deflate/Deflate64 decompression library written in C based
  off dotnet's System.IO.Compression implementation.
